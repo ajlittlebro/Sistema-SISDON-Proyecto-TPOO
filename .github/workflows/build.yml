@@ -1,0 +1,17 @@
+name: Build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - uses: nuget/setup-nuget@v2
+      - run: nuget restore Sistema-SISDON-Proyecto-TPOO.sln
+      - run: msbuild Sistema-SISDON-Proyecto-TPOO.sln /p:Configuration=Release /p:Platform="Any CPU" /m /v:minimal
