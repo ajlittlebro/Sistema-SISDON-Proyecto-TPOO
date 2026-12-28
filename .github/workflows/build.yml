@@ -14,4 +14,4 @@ jobs:
       - uses: microsoft/setup-msbuild@v2
       - uses: nuget/setup-nuget@v2
       - run: nuget restore Sistema-SISDON-Proyecto-TPOO.sln
-      - run: msbuild Sistema-SISDON-Proyecto-TPOO.sln /p:Configuration=Release /p:Platform="Any CPU" /m /v:minimal
+      - run: msbuild Sistema-SISDON-Proyecto-TPOO.csproj /p:Configuration=Release /p:Platform=AnyCPU /m /v:minimal
