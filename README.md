@@ -1,8 +1,11 @@
-# SISDON – Sales & Order Management System (Desktop)
+# SISDON – Desktop Sales & Inventory System
 
 Desktop application developed in 2024 by a team of six students for the course *Taller de Programación Orientada a Objetos* (FIME, UANL) for a local tortilla shop: digital management of inventory, customers, employees and sales. The project was selected for presentation at FIME's 25th Institutional Projects Colloquium.
 
+**[Watch the application](https://alain-tolentino-portfolio.vercel.app/media/sisdon.mp4)** (81 seconds, no sound; all data shown is made up)
+
 ## Features
+
 - **Login** with employee accounts (parameterized OLE DB query)
 - **Customers** – create, edit, search and delete customer records
 - **Inventory** – product stock management
@@ -24,6 +27,8 @@ Requirements: Windows, Visual Studio with the .NET desktop workload, and the [Mi
 1. Open `Sistema-SISDON-Proyecto-TPOO.sln` in Visual Studio.
 2. Restore NuGet packages and build.
 3. Run the project – the Access database file is copied to the output directory.
+
+GitHub Actions builds the project on every push.
 
 Sample login: user `Demo`, password `demo`. The database only contains fictitious records, and the address, e-mail and phone number on the ticket are placeholders.
 
